@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Apple Volt | Ofertas exclusivas</title>
+    <!-- Fuente moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Estilos compartidos -->
+    <link rel="stylesheet" href="css/oferta.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <span>Apple</span><span>Volt</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="accesorios.html">Accesorios</a></li>
+                <li><a href="oferta.html" class="active">Ofertas</a></li>
+                <li><a href="soporte.html">Soporte</a></li>
+                <li><a href="servicio-cliente.html">Servicio al cliente</a></li>
+            </ul>
+            <div class="icons">
+                <i class="fas fa-search"></i>
+                <i class="far fa-heart"></i>
+                <i class="fas fa-shopping-bag"></i>
+                <i class="far fa-user"></i>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Hero específico para ofertas -->
+<section class="hero offers-hero">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1>🔥 Ofertas <span style="color: #d9480f;">imperdibles</span></h1>
+            <p>Hasta 50% de descuento en productos seleccionados. ¡Stock limitado!</p>
+            <a href="#productos" class="btn">Ver ofertas</a>
+            <a href="#" class="btn btn-outline">Contacto</a>
+        </div>
+        <div class="hero-img">
+            <img src="images/logo.jpeg" alt="Ofertas Apple Volt" onerror="this.src='https://placehold.co/400x400/1a1a1a/d9480f?text=Ofertas+Especiales'">
+        </div>
+    </div>
+</section>
+
+
+<section class="countdown-section">
+    <div class="container">
+        <div class="countdown-box">
+            <h3>⏰ ¡Ofertas por tiempo limitado!</h3>
+            <div class="countdown-timer" id="countdown">
+                <div class="countdown-item">
+                    <span id="days">00</span>
+                    <label>Días</label>
+                </div>
+                <div class="countdown-item">
+                    <span id="hours">00</span>
+                    <label>Horas</label>
+                </div>
+                <div class="countdown-item">
+                    <span id="minutes">00</span>
+                    <label>Minutos</label>
+                </div>
+                <div class="countdown-item">
+                    <span id="seconds">00</span>
+                    <label>Segundos</label>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container" id="productos">
+    <div class="shop-header">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Buscar en ofertas...">
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="iPhone">iPhone</button>
+            <button class="filter-btn" data-filter="accesorio">Accesorios</button>
+            <button class="filter-btn" data-filter="mac">Mac</button>
+            <button class="filter-btn" data-filter="watch">Apple Watch</button>
+        </div>
+    </div>
+
+    <!-- Banner de descuento adicional -->
+    <div class="discount-banner">
+        <div class="discount-content">
+            <i class="fas fa-tags"></i>
+            <p><strong>¡Oferta relámpago!</strong> Usa el código <span class="coupon">APPLEVOLT20</span> y obtén <strong>20% EXTRA</strong> en tu compra</p>
+            <button class="copy-coupon" onclick="copyCoupon()"><i class="fas fa-copy"></i> Copiar</button>
+        </div>
+    </div>
+
+    <div class="products-grid" id="productsContainer">
+        <!-- Los productos en oferta se inyectan con JS -->
+    </div>
+</div>
+
+<!-- Sección de testimonios -->
+<section class="testimonials">
+    <div class="container">
+        <h2 class="section-title">Lo que dicen <span style="color: #d9480f;">nuestros clientes</span></h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <p>"Excelente servicio y productos originales. Aproveché las ofertas y todo perfecto."</p>
+                <h4>- María González</h4>
+            </div>
+            <div class="testimonial-card">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <p>"Los descuentos son increíbles. Compré mi iPhone 14 Pro Max con 30% de descuento."</p>
+                <h4>- Carlos Rodríguez</h4>
+            </div>
+            <div class="testimonial-card">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <p>"El envío fue rápido y todo llegó en perfectas condiciones. Volveré a comprar."</p>
+                <h4>- Ana Martínez</h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-content">
+        <div class="footer-col">
+            <h3>Apple Volt</h3>
+            <p>Tienda oficial de tecnología móvil.</p>
+            <div class="social">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-facebook"></i>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <a href="#">Centro de soporte</a>
+            <a href="#">Garantía</a>
+            <a href="#">Devoluciones</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>📞 +1 800 123 APPLE</p>
+            <p>✉️ hola@applevolt.com</p>
+        </div>
+    </div>
+    <div class="container" style="text-align:center; margin-top:2rem; font-size:0.8rem;">
+        <hr style="border-color:#1a1a1a; margin-bottom:1rem;">
+        <p>&copy; 2025 Apple Volt - Energía que conecta</p>
+    </div>
+</footer>
+
+<script src="js/script-ofertas.js"></script>
+</body>
+</html>

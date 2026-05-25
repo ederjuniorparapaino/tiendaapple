@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Apple Volt | Tienda oficial de celulares</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <span>Apple</span><span>Volt</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="accesorios.html">Accesorios</a></li>
+                <li><a href="oferta.html">Ofertas</a></li>
+                <li><a href="soporte.html">Soporte</a></li>
+                <li><a href="servicio-cliente.html">Servicio al cliente</a></li>
+            </ul>
+            <div class="icons">
+                <i class="fas fa-search"></i>
+                <i class="far fa-heart"></i>
+                <i class="fas fa-shopping-bag"></i>
+                <i class="far fa-user"></i>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1>Energía y estilo <br> en cada dispositivo</h1>
+            <p>Los últimos iPhone con rendimiento Apple Volt. Envío gratis y garantía extendida.</p>
+            <a href="accesorios.html" class="btn">Ver colección</a>
+            <a href="oferta.html" class="btn btn-outline">Ofertas flash</a>
+        </div>
+        <div class="hero-img">
+            <!-- imagen ilustrativa (placeholder) -->
+            <img src="images/logo.jpeg">
+        </div>
+    </div>
+</section>
+
+<div class="container">
+    <div class="shop-header">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Buscar celular...">
+        </div>
+        
+    </div>
+
+    <div class="products-grid" id="productsContainer">
+        <!-- Los productos se inyectan con JS -->
+    </div>
+</div>
+
+<footer>
+    <div class="container footer-content">
+        <div class="footer-col">
+            <h3>Apple Volt</h3>
+            <p>Tienda oficial de tecnología móvil.</p>
+            <div class="social">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-facebook"></i>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <a href="#">Centro de soporte</a>
+            <a href="#">Garantía</a>
+            <a href="#">Devoluciones</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>📞 +1 800 123 APPLE</p>
+            <p>✉️ hola@applevolt.com</p>
+        </div>
+    </div>
+    <div class="container" style="text-align:center; margin-top:2rem; font-size:0.8rem;">
+        <hr style="border-color:#334155; margin-bottom:1rem;">
+        <p>&copy; 2025 Apple Volt - Energía que conecta</p>
+    </div>
+</footer>
+
+<script>
+  
+    const productos = [
+        { id: 1, nombre: "iPhone 15 Pro", categoria: "iPhone", precio: 1099, oferta: false, imagen: "images/iphone.jpeg" },
+        { id: 2, nombre: "iPhone 15", categoria: "iPhone", precio: 899, oferta: false, imagen: "images/iphone1.jpeg" },
+        { id: 3, nombre: "iPhone 14 Pro Max", categoria: "iPhone", precio: 999, oferta: true, imagen: "images/iphone2.jpeg" },
+        { id: 4, nombre: "iPhone SE (3rd gen)", categoria: "iPhone", precio: 429, oferta: true, imagen: "images/iphone3.jpeg" },
+        { id: 5, nombre: "iphone 11", categoria: "accesorio", precio: 49, oferta: false, imagen: "images/iphone4.jpeg" },
+        { id: 6, nombre: "iphone 12", categoria: "accesorio", precio: 249, oferta: true, imagen: "images/iphone.jpeg" }
+    ];
+
+    let filtroActivo = "all";
+    let terminoBusqueda = "";
+
+    function renderProductos() {
+        const container = document.getElementById("productsContainer");
+        if (!container) return;
+
+        let productosFiltrados = productos.filter(prod => {
+            
+            if (filtroActivo !== "all") {
+                if (filtroActivo === "oferta") {
+                    if (!prod.oferta) return false;
+                } else {
+                    if (prod.categoria !== filtroActivo) return false;
+                }
+            }
+           
+            if (terminoBusqueda.trim() !== "") {
+                return prod.nombre.toLowerCase().includes(terminoBusqueda.toLowerCase());
+            }
+            return true;
+        });
+
+        if (productosFiltrados.length === 0) {
+            container.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:3rem;">🤖 No encontramos productos con esos filtros.</div>`;
+            return;
+        }
+
+        container.innerHTML = productosFiltrados.map(prod => `
+            <div class="product-card" data-id="${prod.id}">
+                <div class="product-img">
+                    <img src="${prod.imagen}" alt="${prod.nombre}">
+                </div>
+                <div class="product-info">
+                    <div class="product-title">${prod.nombre}</div>
+                    <div class="product-price">$${prod.precio}</div>
+                    ${prod.oferta ? '<span style="background:#fef3c7; color:#b45309; padding:2px 8px; border-radius:30px; font-size:0.7rem;">🔥 Oferta</span>' : ''}
+                    <div><button class="add-to-cart" data-id="${prod.id}"><i class="fas fa-bolt"></i> Añadir al volt</button></div>
+                </div>
+            </div>
+        `).join("");
+
+        // Eventos de botones "Añadir al carrito"
+        document.querySelectorAll('.add-to-cart').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const id = parseInt(btn.getAttribute('data-id'));
+                const producto = productos.find(p => p.id === id);
+                alert(`⚡ ${producto.nombre} agregado a tu carrito Apple Volt.`);
+            });
+        });
+    }
+
+    // Configurar filtros
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            filtroActivo = btn.getAttribute('data-filter');
+            renderProductos();
+        });
+    });
+
+    const searchInput = document.getElementById('searchInput');
+    if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+            terminoBusqueda = e.target.value;
+            renderProductos();
+        });
+    }
+
+    // Inicial
+    renderProductos();
+</script>
+</body>
+</html>

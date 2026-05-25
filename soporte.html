@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Apple Volt | Soporte y Ayuda</title>
+    <!-- Fuente moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Estilos específicos de soporte -->
+    <link rel="stylesheet" href="css/soporte.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <span>Apple</span><span>Volt</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="accesorios.html">Accesorios</a></li>
+                <li><a href="oferta.html">Ofertas</a></li>
+                <li><a href="soporte.html" class="active">Soporte</a></li>
+                <li><a href="servicio-cliente.html">Servicio al cliente</a></li>
+            </ul>
+            <div class="icons">
+                <i class="fas fa-search"></i>
+                <i class="far fa-heart"></i>
+                <i class="fas fa-shopping-bag"></i>
+                <i class="far fa-user"></i>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Hero específico para soporte -->
+<section class="hero support-hero">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1>¿Necesitas <span style="color: #d9480f;">ayuda</span>?</h1>
+            <p>Estamos aquí para ti. Soporte técnico, garantías, devoluciones y más.</p>
+            <a href="#contacto" class="btn">Contactar ahora</a>
+            <a href="#faq" class="btn btn-outline">Preguntas frecuentes</a>
+        </div>
+        <div class="hero-img">
+            <img src="images/logo.jpeg" alt="Soporte Apple Volt" onerror="this.src='https://placehold.co/400x400/1a1a1a/d9480f?text=Soporte+24/7'">
+        </div>
+    </div>
+</section>
+
+<!-- Banner de contacto rápido -->
+<section class="quick-contact">
+    <div class="container">
+        <div class="contact-banner">
+            <div class="contact-item">
+                <i class="fas fa-headset"></i>
+                <h3>Soporte 24/7</h3>
+                <p>+1 800 123 APPLE</p>
+                <span>Llamada gratuita</span>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-whatsapp"></i>
+                <h3>WhatsApp</h3>
+                <p>+52 1 55 1234 5678</p>
+                <span>Respuesta inmediata</span>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <p>soporte@applevolt.com</p>
+                <span>Respuesta en 24h</span>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-video"></i>
+                <h3>Video llamada</h3>
+                <p>Agenda una cita</p>
+                <span>Asesoría personalizada</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Formulario de contacto -->
+<section class="contact-form-section" id="contacto">
+    <div class="container">
+        <div class="form-container">
+            <div class="form-info">
+                <h2>Envíanos un <span style="color: #d9480f;">mensaje</span></h2>
+                <p>Completa el formulario y te responderemos a la brevedad.</p>
+                <div class="info-list">
+                    <div><i class="fas fa-clock"></i> Lunes a Viernes: 9am - 8pm</div>
+                    <div><i class="fas fa-clock"></i> Sábados: 10am - 4pm</div>
+                    <div><i class="fas fa-calendar"></i> Domingos: Cerrado</div>
+                </div>
+                <div class="social-links">
+                    <h4>Síguenos en redes</h4>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-tiktok"></i>
+                </div>
+            </div>
+            <form class="contact-form" id="supportForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo *</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono">
+                </div>
+                <div class="form-group">
+                    <label for="asunto">Asunto *</label>
+                    <select id="asunto" name="asunto" required>
+                        <option value="">Selecciona un tema</option>
+                        <option value="garantia">Garantía</option>
+                        <option value="devolucion">Devolución</option>
+                        <option value="envio">Problemas con envío</option>
+                        <option value="producto">Producto defectuoso</option>
+                        <option value="factura">Facturación</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Describe tu problema o consulta..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="terminos" required>
+                        Acepto los <a href="#">términos y condiciones</a>
+                    </label>
+                </div>
+                <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Enviar mensaje</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Accordion -->
+<section class="faq-section" id="faq">
+    <div class="container">
+        <h2 class="section-title">Preguntas <span style="color: #d9480f;">frecuentes</span></h2>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>¿Cuánto tarda el envío?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Los envíos estándar tardan entre 3-5 días hábiles. El envío express llega en 24-48 horas. Las entregas son gratuitas en compras superiores a $50 USD.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>¿Cómo hago una devolución?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Tienes 30 días naturales desde la recepción del producto para solicitar una devolución. El producto debe estar en su empaque original y sin señales de uso. Contáctanos para generar la guía de devolución gratuita.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>¿Los productos tienen garantía?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Sí, todos nuestros productos tienen garantía de 1 año contra defectos de fábrica. Puedes extender la garantía a 2 años por un costo adicional.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>¿Cómo rastrear mi pedido?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Una vez que tu pedido sea enviado, recibirás un correo con el número de guía. Puedes rastrearlo en nuestro sitio web en la sección "Mi cuenta" o directamente en la página de la paquetería.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>¿Aceptan pagos en cuotas?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Sí, aceptamos pagos con tarjeta de crédito en cuotas. También aceptamos PayPal, transferencia bancaria y criptomonedas seleccionadas.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>¿Qué hago si mi producto llegó dañado?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Lamentamos mucho eso. Contáctanos inmediatamente con fotos del producto y el empaque. Procederemos con el cambio o reembolso sin costo adicional.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Guías y tutoriales -->
+<section class="guides-section">
+    <div class="container">
+        <h2 class="section-title">Guías y <span style="color: #d9480f;">tutoriales</span></h2>
+        <div class="guides-grid">
+            <div class="guide-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Configura tu iPhone</h3>
+                <p>Pasos para configurar tu nuevo dispositivo.</p>
+                <a href="#" class="guide-link">Ver guía →</a>
+            </div>
+            <div class="guide-card">
+                <i class="fas fa-headphones"></i>
+                <h3>Conectar AirPods</h3>
+                <p>Sincroniza tus AirPods con tus dispositivos Apple.</p>
+                <a href="#" class="guide-link">Ver guía →</a>
+            </div>
+            <div class="guide-card">
+                <i class="fas fa-sync-alt"></i>
+                <h3>Restaurar iPhone</h3>
+                <p>Cómo restaurar tu iPhone a fábrica.</p>
+                <a href="#" class="guide-link">Ver guía →</a>
+            </div>
+            <div class="guide-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Protege tu cuenta</h3>
+                <p>Consejos de seguridad para tu Apple ID.</p>
+                <a href="#" class="guide-link">Ver guía →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-content">
+        <div class="footer-col">
+            <h3>Apple Volt</h3>
+            <p>Tienda oficial de tecnología móvil.</p>
+            <div class="social">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-facebook"></i>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <a href="soporte.html">Centro de soporte</a>
+            <a href="#">Garantía</a>
+            <a href="#">Devoluciones</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>📞 +1 800 123 APPLE</p>
+            <p>✉️ hola@applevolt.com</p>
+        </div>
+    </div>
+    <div class="container" style="text-align:center; margin-top:2rem; font-size:0.8rem;">
+        <hr style="border-color:#1a1a1a; margin-bottom:1rem;">
+        <p>&copy; 2025 Apple Volt - Energía que conecta</p>
+    </div>
+</footer>
+
+<script src="js/script-soporte.js"></script>
+</body>
+</html>

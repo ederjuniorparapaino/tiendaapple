@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Apple Volt | Tienda oficial de celulares</title>
+    <!-- Fuente moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/accesorio.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <span>Apple</span><span>Volt</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="accesorios.html">Accesorios</a></li>
+                <li><a href="oferta.html">Ofertas</a></li>
+                <li><a href="soporte.html">Soporte</a></li>
+                <li><a href="servicio-cliente.html">Servicio al cliente</a></li>
+            </ul>
+            <div class="icons">
+                <i class="fas fa-search"></i>
+                <i class="far fa-heart"></i>
+                <i class="fas fa-shopping-bag"></i>
+                <i class="far fa-user"></i>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+<section class="hero video-hero">
+    <div class="hero-video-bg">
+        <video autoplay muted loop playsinline id="heroVideo">
+            <source src="videos/oferta.mp4" type="video/mp4">
+            
+        </video>
+    </div>
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1>Energía y estilo <br> en cada dispositivo</h1>
+            <p>Los últimos iPhone con rendimiento Apple Volt. Envío gratis y garantía extendida.</p>
+            <a href="accesorios.html" class="btn">Ver colección</a>
+            <a href="oferta.html" class="btn btn-outline">Ofertas flash</a>
+        </div>
+        <div class="hero-img">
+            <!-- Puedes cambiar por imagen o video -->
+            <img src="images/logo.jpeg" alt="iPhone 15 Pro" onerror="this.src='https://placehold.co/400x400/1a1a1a/d9480f?text=iPhone+15+Pro'">
+        </div>
+    </div>
+</section>
+
+<div class="container" id="productos">
+    <div class="shop-header">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Buscar celular...">
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="iPhone">iPhone</button>
+            <button class="filter-btn" data-filter="accesorio">Accesorios</button>
+            <button class="filter-btn" data-filter="oferta">En oferta</button>
+        </div>
+    </div>
+
+    <div class="products-grid" id="productsContainer">
+        
+    </div>
+</div>
+
+
+<section class="video-section">
+    <div class="container">
+        <h2 class="section-title">Descubre el <span style="color: #d9480f;">poder</span> de Apple Volt</h2>
+        <div class="video-wrapper">
+            <video controls poster="">
+                
+                <source src="videos/oferta2.mp4" type="video/mp4">
+                
+            </video>
+        </div>
+    </div>
+</section>
+
+
+<section class="gallery-section">
+    <div class="container">
+        <h2 class="section-title">Galería <span style="color: #d9480f;">Apple Volt</span></h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/iphone2.jpeg" alt="iPhone 15 Pro" loading="lazy">
+                <div class="gallery-overlay">iPhone 15 Pro</div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/iphor.jpeg" alt="AirPods Max" loading="lazy">
+                <div class="gallery-overlay">AirPods Max</div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/applewath.jpg" alt="Apple Watch" loading="lazy">
+                <div class="gallery-overlay">Apple Watch</div>
+            </div>
+            <div class="gallery-item">
+                <video muted loop playsinline onmouseover="this.play()" onmouseout="this.pause(); this.currentTime=0;">
+                    <source src="videos/oferta1.mp4" type="video/mp4">
+                </video>
+                <div class="gallery-overlay">Animación iPhone</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-content">
+        <div class="footer-col">
+            <h3>Apple Volt</h3>
+            <p>Tienda oficial de tecnología móvil.</p>
+            <div class="social">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-facebook"></i>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <a href="#">Centro de soporte</a>
+            <a href="#">Garantía</a>
+            <a href="#">Devoluciones</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>📞 +1 800 123 APPLE</p>
+            <p>✉️ hola@applevolt.com</p>
+        </div>
+    </div>
+    <div class="container" style="text-align:center; margin-top:2rem; font-size:0.8rem;">
+        <hr style="border-color:#1a1a1a; margin-bottom:1rem;">
+        <p>&copy; 2025 Apple Volt - Energía que conecta</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

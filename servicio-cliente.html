@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Apple Volt | Servicio al Cliente - Reparaciones</title>
+    <!-- Fuente moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Estilos específicos de servicio al cliente -->
+    <link rel="stylesheet" href="css/servicio-cliente.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <span>Apple</span><span>Volt</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="accesorios.html">Accesorios</a></li>
+                <li><a href="oferta.html">Ofertas</a></li>
+                <li><a href="soporte.html">Soporte</a></li>
+                <li><a href="servicio-cliente.html" class="active">Servicio</a></li>
+            </ul>
+            <div class="icons">
+                <i class="fas fa-search"></i>
+                <i class="far fa-heart"></i>
+                <i class="fas fa-shopping-bag"></i>
+                <i class="far fa-user"></i>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Hero específico para servicio -->
+<section class="hero service-hero">
+    <div class="hero-video-bg">
+        <video autoplay muted loop playsinline id="heroVideo">
+            <source src="videos/taller-fondo.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1>Reparaciones <span style="color: #d9480f;">profesionales</span></h1>
+            <p>Servicio técnico especializado en dispositivos Apple. Garantía en todas nuestras reparaciones.</p>
+            <a href="#servicios" class="btn">Ver servicios</a>
+            <a href="#cotizar" class="btn btn-outline">Cotizar ahora</a>
+        </div>
+        <div class="hero-img">
+            <img src="images/logo.jpeg" alt="Reparación Apple Volt" onerror="this.src='https://placehold.co/400x400/1a1a1a/d9480f?text=Reparaciones+Profesionales'">
+        </div>
+    </div>
+</section>
+
+<!-- Beneficios del servicio -->
+<section class="benefits-section">
+    <div class="container">
+        <h2 class="section-title">¿Por qué <span style="color: #d9480f;">confiar</span> en nosotros?</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <i class="fas fa-certificate"></i>
+                <h3>Certificados</h3>
+                <p>Técnicos certificados por Apple</p>
+            </div>
+            <div class="benefit-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Garantía</h3>
+                <p>6 meses de garantía en reparaciones</p>
+            </div>
+            <div class="benefit-card">
+                <i class="fas fa-tools"></i>
+                <h3>Piezas originales</h3>
+                <p>Solo usamos repuestos originales</p>
+            </div>
+            <div class="benefit-card">
+                <i class="fas fa-clock"></i>
+                <h3>Rapidez</h3>
+                <p>Reparaciones en menos de 24h</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="services-section" id="servicios">
+    <div class="container">
+        <h2 class="section-title">Nuestros <span style="color: #d9480f;">servicios</span></h2>
+        <div class="services-grid" id="servicesContainer">
+            
+        </div>
+    </div>
+</section>
+
+
+<section class="process-video-section">
+    <div class="container">
+        <h2 class="section-title">Conoce nuestro <span style="color: #d9480f;">proceso</span></h2>
+        <div class="video-wrapper">
+            <video controls poster="assets/process-poster.jpg">
+                <source src="videos/soporte.mp4" type="video/mp4">
+                
+                
+            </video>
+        </div>
+        <div class="process-steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h4>Diagnóstico</h4>
+                <p>Evaluación gratuita del dispositivo</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h4>Presupuesto</h4>
+                <p>Te enviamos cotización detallada</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h4>Reparación</h4>
+                <p>Realizamos la reparación con piezas originales</p>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h4>Pruebas</h4>
+                <p>Testeamos el dispositivo antes de entregar</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Galería de trabajos realizados -->
+<section class="gallery-section">
+    <div class="container">
+        <h2 class="section-title">Trabajos <span style="color: #d9480f;">realizados</span></h2>
+        <div class="gallery-filters">
+            <button class="gallery-filter-btn active" data-filter="all">Todos</button>
+            <button class="gallery-filter-btn" data-filter="iphone">iPhone</button>
+            <button class="gallery-filter-btn" data-filter="mac">Mac</button>
+            <button class="gallery-filter-btn" data-filter="ipad">iPad</button>
+        </div>
+        <div class="gallery-grid" id="galleryContainer">
+            
+        </div>
+    </div>
+</section>
+
+
+<section class="quote-section" id="cotizar">
+    <div class="container">
+        <div class="quote-container">
+            <div class="quote-info">
+                <h2>Solicita tu <span style="color: #d9480f;">cotización</span></h2>
+                <p>Completa el formulario y te contactaremos en menos de 1 hora con un presupuesto personalizado.</p>
+                <div class="info-features">
+                    <div><i class="fas fa-check-circle"></i> Diagnóstico gratuito</div>
+                    <div><i class="fas fa-check-circle"></i> Presupuesto sin compromiso</div>
+                    <div><i class="fas fa-check-circle"></i> Recogida y entrega a domicilio</div>
+                </div>
+            </div>
+            <form class="quote-form" id="quoteForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dispositivo">Dispositivo *</label>
+                        <select id="dispositivo" required>
+                            <option value="">Selecciona</option>
+                            <option value="iphone">iPhone</option>
+                            <option value="ipad">iPad</option>
+                            <option value="mac">MacBook</option>
+                            <option value="watch">Apple Watch</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="problema">Descripción del problema *</label>
+                    <textarea id="problema" rows="4" required placeholder="Describe detalladamente el problema que presenta tu dispositivo..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="file-label">
+                        <i class="fas fa-upload"></i> Adjuntar fotos (opcional)
+                        <input type="file" id="fotos" accept="image/*" multiple style="display: none;">
+                    </label>
+                    <span id="file-name" class="file-name"></span>
+                </div>
+                <button type="submit" class="btn-submit"><i class="fas fa-calculator"></i> Solicitar cotización</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonios -->
+<section class="testimonials-section">
+    <div class="container">
+        <h2 class="section-title">Lo que dicen <span style="color: #d9480f;">nuestros clientes</span></h2>
+        <div class="testimonials-slider">
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Repararon mi iPhone en menos de 2 horas. Excelente servicio y precio justo."</p>
+                <h4>- Carlos Méndez</h4>
+                <span>iPhone 14 Pro</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Mi MacBook quedó como nueva. El técnico fue muy profesional y resolvió todas mis dudas."</p>
+                <h4>- Laura Fernández</h4>
+                <span>MacBook Pro</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p>"Muy buen servicio, me dieron seguimiento constante y la garantía me da confianza."</p>
+                <h4>- Roberto Díaz</h4>
+                <span>iPad Air</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-content">
+        <div class="footer-col">
+            <h3>Apple Volt</h3>
+            <p>Tienda oficial de tecnología móvil.</p>
+            <div class="social">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-facebook"></i>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Servicios</h4>
+            <a href="#servicios">Reparaciones</a>
+            <a href="#cotizar">Cotizaciones</a>
+            <a href="#">Garantía</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>📞 +1 800 123 APPLE</p>
+            <p>✉️ servicio@applevolt.com</p>
+        </div>
+    </div>
+    <div class="container" style="text-align:center; margin-top:2rem; font-size:0.8rem;">
+        <hr style="border-color:#1a1a1a; margin-bottom:1rem;">
+        <p>&copy; 2025 Apple Volt - Servicio técnico especializado</p>
+    </div>
+</footer>
+
+<script src="js/script-servicio.js"></script>
+</body>
+</html>
